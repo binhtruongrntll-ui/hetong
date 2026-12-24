@@ -1,6 +1,6 @@
 /* 离线缓存：安装时把整个应用存进浏览器，之后打开不需要服务器，也不需要网络。路径都相对本文件所在的文件夹 */
-const FILES = ["./icon-180.png","./icon-192.png","./icon-512.png","./icon-mask.png","./index-Bj2gEGej.css","./index-DC7WG0OA.js","./","./manifest.webmanifest"];
-const CACHE = 'contract-filler-8b8b655f3eb2';
+const FILES = ["./icon-180.png","./icon-192.png","./icon-512.png","./icon-mask.png","./index-BP3CCk2b.css","./index-ac5M994K.js","./","./manifest.webmanifest"];
+const CACHE = 'contract-filler-c8b0a3066473';
 // 只清自己的旧缓存：同一个 GitHub 网址下可能还有别的应用。Mac 上最早的版本用的是 app- 开头
 const mine = (k) => k.startsWith('contract-filler-') || (location.hostname === 'localhost' && k.startsWith('app-'));
 
